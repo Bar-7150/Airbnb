@@ -1,0 +1,14 @@
+<% layout('layouts/boilerplate') -%>
+<body>
+    <h3>Create a new list</h3>
+    <form method="POST" action="/listings">
+        <input  name="listing[title]" placeholder="title" type="text"><br><br>
+        <textarea  name="listing[description]" placeholder="describe your place" type="text"></textarea><br> 
+        <input name="listing[image]" placeholder="enter image url" type="text"><br><br>
+        <input  name="listing[price]" placeholder="enter price" type="number"><br><br>
+        <input  name="listing[location]" placeholder="ente your location" type="text"><br><br>
+        <input  name="listing[country]" placeholder="enter your location" type="text"><br><br>
+        <button>Add</button>
+    </form>
+    
+</body>
