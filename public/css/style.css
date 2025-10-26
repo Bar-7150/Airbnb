@@ -1,8 +1,12 @@
 body{
     /*font-family: ;*/
+    font-family: "Plus Jakarta Sans", "sans-serif" !important;
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+}
+.container{
+    flex: 1;
 }
 .navbar{
     height: 5rem;
@@ -74,4 +78,15 @@ body{
     opacity: 0.2;
     background-color: aliceblue;
 }
-
+.add-btn{
+    background-color: #fb424d !important;
+    border: none;
+}
+.edit-btn{
+     background-color: #fb424d !important;
+     border: none;
+}
+/*Show Page*/
+.show-img{
+    height: 30vh;
+}
